@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>MY LABRADORS - [YourSiteName]</title>
+  <style>
+    body{font-family: system-ui, sans-serif; margin:0; padding:0; color:#222;}
+    header{background:#f5f5f5;padding:18px;text-align:center}
+    .container{max-width:980px;margin:18px auto;padding:0 12px}
+    .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px}
+    .card{border:1px solid #e0e0e0;padding:12px;border-radius:8px}
+    img{width:100%;height:220px;object-fit:cover;border-radius:6px}
+    h2{margin:.4rem 0}
+    .meta{font-size:.95rem;color:#444}
+    footer{padding:14px;text-align:center;font-size:.9rem;color:#666}
+    .contact{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin:12px 0}
+    .btn{padding:8px 12px;border-radius:6px;text-decoration:none;background:#0b74de;color:white}
+    .terms{font-size:.9rem;background:#fafafa;padding:10px;border-radius:6px;border:1px dashed #eee}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>MY LABRADORS</h1>
+    <div>Best show-prep Labrador puppies — Contact: <strong>[YOUR NAME]</strong></div>
+  </header>
+
+  <div class="container">
+    <section>
+      <h2>Available Puppies</h2>
+      <div class="grid">
+        <!-- Dog 1 -->
+        <div class="card">
+          <img src="images/dog1.jpg" alt="Dog 1">
+          <h3>नाम: Rocky</h3>
+          <div class="meta">उम्र: 3 महीने • Breed: Labrador Mix</div>
+          <p>Vaccinated: हाँ • Temperament: Friendly • Tail thickness: Improving</p>
+          <p><strong>Price:</strong> ₹[PRICE] (negotiable)</p>
+          <div class="contact">
+            <a class="btn" href="tel:+91XXXXXXXXXX">Call</a>
+            <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Hi%20I%20saw%20your%20puppy%20on%20website" target="_blank">WhatsApp</a>
+            <a class="btn" href="mailto:you@example.com">Email</a>
+          </div>
+        </div>
+
+        <!-- Dog 2 -->
+        <div class="card">
+          <img src="images/dog2.jpg" alt="Dog 2">
+          <h3>नाम: Bella</h3>
+          <div class="meta">उम्र: 3 महीने • Breed: Labrador Mix</div>
+          <p>Vaccinated: हाँ • Temperament: Calm</p>
+          <p><strong>Price:</strong> ₹[PRICE]</p>
+          <div class="contact">
+            <a class="btn" href="tel:+91XXXXXXXXXX">Call</a>
+            <a class="btn" href="https://wa.me/91XXXXXXXXXX?text=Hi%20I%20saw%20your%20puppy%20on%20website" target="_blank">WhatsApp</a>
+            <a class="btn" href="mailto:you@example.com">Email</a>
+          </div>
+        </div>
+
+        <!-- Add more cards similarly -->
+      </div>
+    </section>
+
+    <section style="margin-top:18px">
+      <h2>About / Terms</h2>
+      <div class="terms">
+        <p>हम puppies को ethical तरीके से दे रहे हैं — सभी vaccination और health check details यहां दी जाएँगी। Delivery और price conditions पहले तय होंगी। यह वेबसाइट केवल संपर्क और जानकारी के लिए है।</p>
+      </div>
+    </section>
+
+    <section style="margin-top:18px">
+      <h2>Contact Owner</h2>
+      <p><strong>Name:</strong> [YOUR NAME] • <strong>Phone/WhatsApp:</strong> +91XXXXXXXXXX • <strong>Email:</strong> you@example.com</p>
+    </section>
+  </div>
+
+  <footer>
+    © <span id="yr"></span> [YourSiteName] — All Rights Reserved.
+  </footer>
+
+  <script>document.getElementById('yr').textContent=(new Date()).getFullYear();</script>
+</body>
+</html>
